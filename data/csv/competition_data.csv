@@ -1,0 +1,111 @@
+City,Coffee Shop Name,Category,Latitude,Longitude,Street,Street Number,Brand,OSM ID,OSM Type
+Jersey City,Legal Grounds,Other Café,40.7157911,-74.0414961,,,,846097808,node
+Jersey City,Basic Coffee Shop,Other Café,40.7266477,-74.0436947,8th St,235,,1235041675,node
+Jersey City,Starbucks,Starbucks,40.7263081,-74.0331745,Town Square Place,111,Starbucks,2712074757,node
+Jersey City,Wonder Bagels,Other Café,40.7205894,-74.0469127,,,,3325759548,node
+Jersey City,Short Grain,Other Café,40.7172605,-74.0429425,Montgomery Street,183,,4142807703,node
+Jersey City,Gregorys Coffee,Other Café,40.7164936,-74.0329709,,,Gregorys Coffee,4825412622,node
+Jersey City,Starbucks,Starbucks,40.7160533,-74.0332033,Exchange Place,15,Starbucks,4825490321,node
+Jersey City,Lackawanna Coffee,Other Café,40.720768,-74.0392736,Bay Street,140,,5083880384,node
+Jersey City,Starbucks,Starbucks,40.7323956,-74.0629413,Path Plaza,3,Starbucks,5195826565,node
+Jersey City,Starbucks,Starbucks,40.7193798,-74.0416979,Christopher Columbus Drive,98,Starbucks,5195826570,node
+Jersey City,Whealth Kitchen,Other Café,40.7324626,-74.0608869,Pavonia Avenue,615,,5655037167,node
+Jersey City,Canard Café Bar,Other Café,40.7202225,-74.0346147,,,,5967701100,node
+Jersey City,Hidden Grounds Coffee,Other Café,40.721548,-74.0401924,,,,5982109885,node
+Jersey City,Mod Cup,Other Café,40.7368301,-74.0676889,Senate Place,25,,6389091386,node
+Jersey City,Gemini JC - Latin American,Other Café,40.7200542,-74.0468324,Jersey Avenue,506,,6989887803,node
+Jersey City,Babo Teahouse,Other Café,40.7267158,-74.0320126,River Drive South,10,,7423871788,node
+Jersey City,Lackawanna Coffee,Other Café,40.718529,-74.0437886,,,,7587287424,node
+Jersey City,Dream Vista Cafe/Shop,Other Café,40.7164293,-74.0419549,,,,7613785085,node
+Jersey City,Clo Coffee Co.,Other Café,40.7289866,-74.0633823,Newkirk Street,97,,8640916730,node
+Jersey City,Bluestone Lane,Other Café,40.713302,-74.0342236,,,Bluestone Lane,8893394717,node
+Jersey City,B18 Coffee Kitchen,Other Café,40.7141877,-74.0432704,,,,8893469718,node
+Jersey City,Brewshot,Other Café,40.7151767,-74.0461596,Regent Street,9,,8893505517,node
+Jersey City,3 Guys From Italy,Other Café,40.731501,-74.0651235,John F. Kennedy Boulevard,2854,,8904829119,node
+Jersey City,SEP Cafe,Other Café,40.7310632,-74.055557,Newark Avenue,530B,,9538728537,node
+Jersey City,Cafe Peanut,Other Café,40.7323295,-74.0570459,Newark Avenue,586,,9538839141,node
+Jersey City,One Two Cup Cafe,Other Café,40.7142911,-74.039731,,,,9654066988,node
+Jersey City,PrkUp Coffee,Other Café,40.7141802,-74.0418829,Van Vorst Street,197,,9654087801,node
+Jersey City,Semicolon Cafe,Other Café,40.7143869,-74.0347971,,,,9659314876,node
+Jersey City,Maman,Other Café,40.7146968,-74.033523,,,,9659314879,node
+Jersey City,Cafe Dolma,Other Café,40.7163737,-74.0459907,,,,9661654060,node
+Jersey City,Bwè Kafe,Other Café,40.7311258,-74.0315847,River Drive,140,,9716924270,node
+Jersey City,Hidden Grounds,Other Café,40.7221071,-74.0463529,,,,9923223105,node
+Jersey City,Dames Coffee,Other Café,40.7235453,-74.045881,,,,9923223111,node
+Jersey City,Gia Gelato & Cafe,Other Café,40.7233926,-74.0497944,Newark Avenue,281,,9923360970,node
+Jersey City,Choc O Pain French Bakery and Café,Other Café,40.7210058,-74.0463093,,,,9923786492,node
+Jersey City,Gussy's Cafe,Other Café,40.7238936,-74.0499251,,,,9995781427,node
+Jersey City,Busy Bee Organics,Other Café,40.7441317,-74.0443673,Palisade Avenue,451,,10065608198,node
+Jersey City,Modcup Coffee,Other Café,40.7449976,-74.0438198,Palisade Avenue,479,,10065608199,node
+Jersey City,Into the Void,Other Café,40.7229986,-74.0510249,,,,10076175801,node
+Jersey City,The Grind,Other Café,40.71173,-74.0627882,Communipaw Avenue,360,,10248373540,node
+Jersey City,Cafe Lafayette,Other Café,40.711749,-74.0582868,Maple Street,74,,10249411177,node
+Jersey City,Prato Bakery,Other Café,40.7208534,-74.0401893,,,,10560835537,node
+Jersey City,Gotan,Other Café,40.7140807,-74.0411461,,,,10743675283,node
+Jersey City,Le Four Bakery & Cafe,Other Café,40.7207946,-74.0464334,Jersey Avenue,520,,10929414513,node
+Jersey City,The Sicilian Guy,Other Café,40.7218158,-74.0467924,,,,11048779916,node
+Jersey City,Deli Plus,Other Café,40.7319445,-74.0627847,PATH Plaza,24,,11074226305,node
+Jersey City,Belle Âme Cafe,Other Café,40.7346786,-74.0627304,Cottage Street,76,,11938017232,node
+Jersey City,The Hive,Other Café,40.7250663,-74.0456626,Jersey Avenue,615,,12160474858,node
+Jersey City,Scram Bakery,Other Café,40.7235714,-74.0441497,,,,12183084818,node
+Jersey City,The Cafe at Journal Squared,Other Café,40.7324929,-74.0602735,Pavonia Avenue,595,,12319989497,node
+Jersey City,O Kafe,Other Café,40.7276233,-74.04354,Pavonia Avenue,230,,12563325056,node
+Jersey City,Kaffa Espresso Bar,Other Café,40.7234488,-74.0494491,,,,12828894815,node
+Jersey City,Sober Shot,Other Café,40.7203569,-74.04666280000001,Jersey Avenue,314,,13001729367,node
+Jersey City,Mojo Coffee,Other Café,40.7207308,-74.0446023,,,,13001779705,node
+Jersey City,Simple Coffee,Other Café,40.7193325,-74.0329515,Hudson Street,210,,13879448868,node
+Jersey City,Uni Uni Boba Tea,Other Café,40.7266881,-74.0403116,Marin Boulevard,485,,13896599196,node
+Jersey City,Call Me Mia,Other Café,40.722884,-74.0496497,,,,14175658771,node
+Jersey City,Snapdragon Coffee & Social,Other Café,40.7211378,-74.0699997,Monticello Avenue,190,,419396862,way
+Jersey City,Cafe Sole,Other Café,40.7158592,-74.068495,Communipaw Avenue,496,,419401119,way
+Jersey City,Starbucks,Starbucks,40.7266513,-74.0378971,Mall Drive West,30,Starbucks,632686089,way
+Hoboken,Empire Coffee & Tea Co.,Other Café,40.7413494,-74.0307015,Bloomfield Street,338,,1030333135,node
+Hoboken,Gateway Cafe JWO,Other Café,40.7432995,-74.0275099,,,,5335337270,node
+Hoboken,Starbucks,Starbucks,40.7510948,-74.025413,Hudson Street,1205,Starbucks,5351832787,node
+Hoboken,Bobabucks,Other Café,40.7370621,-74.0386172,,,,5358569118,node
+Hoboken,Black Rail Coffee,Other Café,40.7489749,-74.0382675,Jackson Street,800,,5892627596,node
+Hoboken,Starbucks,Starbucks,40.7366716,-74.0301652,Newark Street,51,Starbucks,6127095703,node
+Hoboken,Starbucks,Starbucks,40.7406046,-74.0301442,Washington Street,314,Starbucks,6127380526,node
+Hoboken,Bluestone Lane,Other Café,40.741598,-74.0294368,,,Bluestone Lane,6140954582,node
+Hoboken,America's Cup,Other Café,40.7449652,-74.0251252,,,,6663013941,node
+Hoboken,Gong Cha,Other Café,40.7430352,-74.0290045,,,Gong Cha,6779611371,node
+Hoboken,Kung Fu Tea,Other Café,40.7433555,-74.0293171,Washington Street,536,Kung Fu Tea,6779611376,node
+Hoboken,Jefferson's Coffee,Other Café,40.7433077,-74.0293247,Washington Street,534,,6779611377,node
+Hoboken,Blue Angel Cafe & Bakery,Other Café,40.7363362,-74.0299117,Hudson Street,79,,6789145021,node
+Hoboken,Empanadas Cafe,Other Café,40.7381411,-74.0304892,,,,6789145040,node
+Hoboken,La Bouche Café,Other Café,40.7379341,-74.0324575,,,,6789145085,node
+Hoboken,Bwè Kafe,Other Café,40.7487645,-74.0276642,Washington Street,1002,,6793958714,node
+Hoboken,Tosti,Other Café,40.7494352,-74.0274519,,,,6793958722,node
+Hoboken,The Little Grocery,Other Café,40.7516922,-74.0267628,Washington Street,1212,,6793958753,node
+Hoboken,Forum Coffee,Other Café,40.7381846,-74.0304769,,,,9627690281,node
+Hoboken,Cannon Cafe,Other Café,40.7443128,-74.0246936,,,,10108020205,node
+Hoboken,Pierce Cafe,Other Café,40.7449671,-74.0240459,,,,10108020206,node
+Hoboken,Green Pear Cafe,Other Café,40.7381628,-74.0363205,,,,10251067927,node
+Hoboken,Hidden Grounds Coffee,Other Café,40.7451649,-74.030525,,,,10723899579,node
+Hoboken,Choc O Pain,Other Café,40.7545419,-74.025369,,,,11423445869,node
+Hoboken,Cowabunga Coffee Roasters,Other Café,40.7531427,-74.023512,14th Street,2,,11817568755,node
+Hoboken,Yuki's,Other Café,40.7469643,-74.0378202,,,,11836242465,node
+Hoboken,Gotan,Other Café,40.7476989,-74.0385146,,,,11836272634,node
+Hoboken,Mojo Coffee Company,Other Café,40.746238,-74.0289305,,,,11935167289,node
+Hoboken,Paris Baguette,Other Café,40.749199,-74.0256208,Maxwell Lane,1000,,12068893155,node
+Hoboken,Bwè Kafe,Other Café,40.7545772,-74.0322391,Adams Street,1401,,13246966835,node
+Hoboken,Haraz Coffee House,Other Café,40.7367899,-74.0297864,Hudson Street,89,,14140742286,node
+Hoboken,Joboken Cafe,Other Café,40.7357909,-74.0295345,Hudson Place,23,,617820722,way
+Hoboken,,Other Café,40.7525308,-74.0339534,,,,1332086997,way
+New Brunswick,Starbucks,Starbucks,40.4870148,-74.4156564,Route 1,23,Starbucks,537435143,node
+New Brunswick,EastWest,Other Café,40.4979282,-74.4516066,,,,1708050721,node
+New Brunswick,Paparazzi Cafe,Other Café,40.4999002,-74.4461807,,,,4404553692,node
+New Brunswick,Starbucks,Starbucks,40.4974685,-74.4468142,Somerset Street,100,Starbucks,4425848845,node
+New Brunswick,Douglass Cafe,Other Café,40.484603,-74.436566,George Street,100,,4435479834,node
+New Brunswick,Cook Cafe,Other Café,40.4790454,-74.4315647,Biel Road,59,,4435485825,node
+New Brunswick,Bagel Nosh,Other Café,40.4948418,-74.4436903,George Street,357,,4449522010,node
+New Brunswick,Semicolon Cafe,Other Café,40.4948275,-74.4439934,George Street,356,,4449522011,node
+New Brunswick,Starbucks,Starbucks,40.4992414,-74.4483147,College Avenue,38,Starbucks,4530766813,node
+New Brunswick,Red Lion Cafe,Other Café,40.5027617,-74.4518324,College Avenue,126,,9223857242,node
+New Brunswick,Hidden Grounds Coffee,Other Café,40.4988383,-74.4517473,Easton Avenue,106,,11115127045,node
+New Brunswick,DC Bagels,Other Café,40.484622,-74.4367903,George Street,100,,12368701513,node
+New Brunswick,AKIHI Bubble Tea,Other Café,40.4995373,-74.4485435,College Avenue,48,,12617073231,node
+New Brunswick,Haraz Coffee House,Other Café,40.4958958,-74.443952,,,,12773319202,node
+New Brunswick,Khyber Coffee & Tea House,Other Café,40.4957327,-74.4449213,Church Street,110,,12773319203,node
+New Brunswick,Hidden Grounds Chai & Coffee House,Other Café,40.4967944,-74.4471012,Easton Avenue,4C,,12773319204,node
+New Brunswick,Friend's Cafe,Other Café,40.4983838,-74.4564655,Robinson Street,52,,1023343704,way

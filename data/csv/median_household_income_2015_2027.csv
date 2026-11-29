@@ -1,0 +1,40 @@
+City,State,Year,Median_Household_Income,Data_Type
+Jersey City,New Jersey,2015,60703,Historical
+Jersey City,New Jersey,2016,62734,Historical
+Jersey City,New Jersey,2017,66270,Historical
+Jersey City,New Jersey,2018,70752,Historical
+Jersey City,New Jersey,2019,75909,Historical
+Jersey City,New Jersey,2020,76486,Historical
+Jersey City,New Jersey,2021,81390,Historical
+Jersey City,New Jersey,2022,91687,Historical
+Jersey City,New Jersey,2023,95210,Historical
+Jersey City,New Jersey,2024,97710,Historical
+Jersey City,New Jersey,2025,102200,Forecast
+Jersey City,New Jersey,2026,106900,Forecast
+Jersey City,New Jersey,2027,111800,Forecast
+Hoboken,New Jersey,2015,115835,Historical
+Hoboken,New Jersey,2016,119000,Historical
+Hoboken,New Jersey,2017,127002,Historical
+Hoboken,New Jersey,2018,138994,Historical
+Hoboken,New Jersey,2019,148336,Historical
+Hoboken,New Jersey,2020,152124,Historical
+Hoboken,New Jersey,2021,160472,Historical
+Hoboken,New Jersey,2022,168361,Historical
+Hoboken,New Jersey,2023,178035,Historical
+Hoboken,New Jersey,2024,178015,Historical
+Hoboken,New Jersey,2025,186500,Forecast
+Hoboken,New Jersey,2026,195200,Forecast
+Hoboken,New Jersey,2027,204100,Forecast
+New Brunswick,New Jersey,2015,43140,Historical
+New Brunswick,New Jersey,2016,44543,Historical
+New Brunswick,New Jersey,2017,45201,Historical
+New Brunswick,New Jersey,2018,47652,Historical
+New Brunswick,New Jersey,2019,49890,Historical
+New Brunswick,New Jersey,2020,51220,Historical
+New Brunswick,New Jersey,2021,54610,Historical
+New Brunswick,New Jersey,2022,58940,Historical
+New Brunswick,New Jersey,2023,62110,Historical
+New Brunswick,New Jersey,2024,65385,Historical
+New Brunswick,New Jersey,2025,68100,Forecast
+New Brunswick,New Jersey,2026,70900,Forecast
+New Brunswick,New Jersey,2027,73800,Forecast
