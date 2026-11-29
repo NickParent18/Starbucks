@@ -2,6 +2,17 @@
 
 A Quantitative Decision Making (QDM) project at Seton Hall University. It compares three New Jersey markets for a possible new Starbucks location: **Jersey City, Hoboken, and New Brunswick**. The cities are compared on population, income, age, existing coffee-shop competition, and commercial rent.
 
+## Team
+
+| Team member | Charts |
+|-------------|--------|
+| Angelina | 1–2: Population |
+| Julie | 3–4: Household income |
+| Avery | 5–6: Median age and population forecast |
+| Elizabeth | 7–8: Income forecast and existing Starbucks locations |
+| Gabe | 9–10: Coffee shop competition |
+| Nick | 11–13: Commercial rent |
+
 ## Charts
 
 | # | Chart | Workbook |
