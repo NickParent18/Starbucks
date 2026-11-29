@@ -1,0 +1,782 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.0819.2015                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='aeb4ede5ecf0230fced39605756143ac98da6b9109fdc9ce08d562e9065199e9' _.fcp.WorkbookFingerprinting.true...creator-author-id='aeb4ede5ecf0230fced39605756143ac98da6b9109fdc9ce08d562e9065199e9' _.fcp.WorkbookFingerprinting.true...creator-license-type='paid' _.fcp.WorkbookFingerprinting.true...creator-machine-id='aeb4ede5ecf0230fced39605756143ac98da6b9109fdc9ce08d562e9065199e9' _.fcp.WorkbookFingerprinting.true...license-type='paid' _.fcp.WorkbookFingerprinting.true...machine-id='aeb4ede5ecf0230fced39605756143ac98da6b9109fdc9ce08d562e9065199e9' original-version='18.1' source-build='2026.2.2 (20262.26.0819.2015)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Competition Data (Starbuck Location Analysis 1)' inline='true' name='federated.19psqbz0b8pklg13fgrcs1r7zucv' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Starbuck Location Analysis 1' name='excel-direct.0ova5140zk8u8i1bovguf0qxk6bm'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/costaga1/OneDrive - Seton Hall University/Starbuck Location Analysis 1.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.0ova5140zk8u8i1bovguf0qxk6bm' name='Competition Data' table='[&apos;Competition Data$&apos;]' type='table'>
+          <columns gridOrigin='A1:J111:no:A1:J111:0' header='yes' outcome='2'>
+            <column datatype='string' name='City' ordinal='0' />
+            <column datatype='string' name='Coffee Shop Name' ordinal='1' />
+            <column datatype='string' name='Category' ordinal='2' />
+            <column datatype='real' name='Latitude' ordinal='3' />
+            <column datatype='real' name='Longitude' ordinal='4' />
+            <column datatype='string' name='Street' ordinal='5' />
+            <column datatype='string' name='Street Number' ordinal='6' />
+            <column datatype='string' name='Brand' ordinal='7' />
+            <column datatype='integer' name='OSM ID' ordinal='8' />
+            <column datatype='string' name='OSM Type' ordinal='9' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Competition Data]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:J111:no:A1:J111:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>2</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>City</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[City]</local-name>
+            <parent-name>[Competition Data]</parent-name>
+            <remote-alias>City</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Competition Data_E1577CAFF2F549519BADE970A27713D8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Coffee Shop Name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Coffee Shop Name]</local-name>
+            <parent-name>[Competition Data]</parent-name>
+            <remote-alias>Coffee Shop Name</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Competition Data_E1577CAFF2F549519BADE970A27713D8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Category</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Category]</local-name>
+            <parent-name>[Competition Data]</parent-name>
+            <remote-alias>Category</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Competition Data_E1577CAFF2F549519BADE970A27713D8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Latitude</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Latitude]</local-name>
+            <parent-name>[Competition Data]</parent-name>
+            <remote-alias>Latitude</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Competition Data_E1577CAFF2F549519BADE970A27713D8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Longitude</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Longitude]</local-name>
+            <parent-name>[Competition Data]</parent-name>
+            <remote-alias>Longitude</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Competition Data_E1577CAFF2F549519BADE970A27713D8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Street</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Street]</local-name>
+            <parent-name>[Competition Data]</parent-name>
+            <remote-alias>Street</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Competition Data_E1577CAFF2F549519BADE970A27713D8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Street Number</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Street Number]</local-name>
+            <parent-name>[Competition Data]</parent-name>
+            <remote-alias>Street Number</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Competition Data_E1577CAFF2F549519BADE970A27713D8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Brand</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Brand]</local-name>
+            <parent-name>[Competition Data]</parent-name>
+            <remote-alias>Brand</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Competition Data_E1577CAFF2F549519BADE970A27713D8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>OSM ID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[OSM ID]</local-name>
+            <parent-name>[Competition Data]</parent-name>
+            <remote-alias>OSM ID</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Competition Data_E1577CAFF2F549519BADE970A27713D8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>OSM Type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[OSM Type]</local-name>
+            <parent-name>[Competition Data]</parent-name>
+            <remote-alias>OSM Type</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Competition Data_E1577CAFF2F549519BADE970A27713D8]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+      <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column aggregation='Avg' datatype='real' name='[Latitude]' role='measure' semantic-role='[Geographical].[Latitude]' type='quantitative' />
+      <column aggregation='Avg' datatype='real' name='[Longitude]' role='measure' semantic-role='[Geographical].[Longitude]' type='quantitative' />
+      <column caption='Osm Id' datatype='integer' name='[OSM ID]' role='dimension' type='ordinal' />
+      <column caption='Competition Data' datatype='table' name='[__tableau_internal_object_id__].[Competition Data_E1577CAFF2F549519BADE970A27713D8]' role='measure' type='quantitative' />
+      <column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Category:nk]' palette='tableau10_10_0' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Other Café&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Starbucks&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Competition Data' id='Competition Data_E1577CAFF2F549519BADE970A27713D8'>
+            <properties context=''>
+              <relation connection='excel-direct.0ova5140zk8u8i1bovguf0qxk6bm' name='Competition Data' table='[&apos;Competition Data$&apos;]' type='table'>
+                <columns gridOrigin='A1:J111:no:A1:J111:0' header='yes' outcome='2'>
+                  <column datatype='string' name='City' ordinal='0' />
+                  <column datatype='string' name='Coffee Shop Name' ordinal='1' />
+                  <column datatype='string' name='Category' ordinal='2' />
+                  <column datatype='real' name='Latitude' ordinal='3' />
+                  <column datatype='real' name='Longitude' ordinal='4' />
+                  <column datatype='string' name='Street' ordinal='5' />
+                  <column datatype='string' name='Street Number' ordinal='6' />
+                  <column datatype='string' name='Brand' ordinal='7' />
+                  <column datatype='integer' name='OSM ID' ordinal='8' />
+                  <column datatype='string' name='OSM Type' ordinal='9' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Decision Matrix (Starbuck Location Analysis 1)' inline='true' name='federated.1t2stg90oakip01a5ogz20p3zg9o' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Starbuck Location Analysis 1' name='excel-direct.07lai4o0n6xes71gz1b2209h915c'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/costaga1/OneDrive - Seton Hall University/Starbuck Location Analysis 1.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.07lai4o0n6xes71gz1b2209h915c' name='Decision Matrix' table='[&apos;Decision Matrix$&apos;]' type='table'>
+          <columns gridOrigin='A1:G4:no:A1:G4:0' header='yes' outcome='6'>
+            <column datatype='string' name='City' ordinal='0' />
+            <column datatype='integer' name='Population' ordinal='1' />
+            <column datatype='integer' name='Median Income' ordinal='2' />
+            <column datatype='real' name='Median Age' ordinal='3' />
+            <column datatype='integer' name='Cafes' ordinal='4' />
+            <column datatype='real' name='Rent per SF' ordinal='5' />
+            <column datatype='real' name='Cafes per 10,000' ordinal='6' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Decision Matrix]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:G4:no:A1:G4:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>City</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[City]</local-name>
+            <parent-name>[Decision Matrix]</parent-name>
+            <remote-alias>City</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Decision Matrix_3FF92D1201A546B3AD44D09634115828]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Population</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Population]</local-name>
+            <parent-name>[Decision Matrix]</parent-name>
+            <remote-alias>Population</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Decision Matrix_3FF92D1201A546B3AD44D09634115828]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Median Income</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Median Income]</local-name>
+            <parent-name>[Decision Matrix]</parent-name>
+            <remote-alias>Median Income</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Decision Matrix_3FF92D1201A546B3AD44D09634115828]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Median Age</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Median Age]</local-name>
+            <parent-name>[Decision Matrix]</parent-name>
+            <remote-alias>Median Age</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Decision Matrix_3FF92D1201A546B3AD44D09634115828]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Cafes</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Cafes]</local-name>
+            <parent-name>[Decision Matrix]</parent-name>
+            <remote-alias>Cafes</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Decision Matrix_3FF92D1201A546B3AD44D09634115828]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Rent per SF</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Rent per SF]</local-name>
+            <parent-name>[Decision Matrix]</parent-name>
+            <remote-alias>Rent per SF</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Decision Matrix_3FF92D1201A546B3AD44D09634115828]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Cafes per 10,000</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Cafes per 10,000]</local-name>
+            <parent-name>[Decision Matrix]</parent-name>
+            <remote-alias>Cafes per 10,000</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Decision Matrix_3FF92D1201A546B3AD44D09634115828]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column caption='Decision Matrix' datatype='table' name='[__tableau_internal_object_id__].[Decision Matrix_3FF92D1201A546B3AD44D09634115828]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Decision Matrix' id='Decision Matrix_3FF92D1201A546B3AD44D09634115828'>
+            <properties context=''>
+              <relation connection='excel-direct.07lai4o0n6xes71gz1b2209h915c' name='Decision Matrix' table='[&apos;Decision Matrix$&apos;]' type='table'>
+                <columns gridOrigin='A1:G4:no:A1:G4:0' header='yes' outcome='6'>
+                  <column datatype='string' name='City' ordinal='0' />
+                  <column datatype='integer' name='Population' ordinal='1' />
+                  <column datatype='integer' name='Median Income' ordinal='2' />
+                  <column datatype='real' name='Median Age' ordinal='3' />
+                  <column datatype='integer' name='Cafes' ordinal='4' />
+                  <column datatype='real' name='Rent per SF' ordinal='5' />
+                  <column datatype='real' name='Cafes per 10,000' ordinal='6' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Coffee Shop Competition by City'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Competition Data (Starbuck Location Analysis 1)' name='federated.19psqbz0b8pklg13fgrcs1r7zucv' />
+          </datasources>
+          <datasource-dependencies datasource='federated.19psqbz0b8pklg13fgrcs1r7zucv'>
+            <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+            <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column caption='Osm Id' datatype='integer' name='[OSM ID]' role='dimension' type='ordinal' />
+            <column-instance column='[OSM ID]' derivation='Count' name='[cnt:OSM ID:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[City]' derivation='None' name='[none:City:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.19psqbz0b8pklg13fgrcs1r7zucv].[none:Category:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.19psqbz0b8pklg13fgrcs1r7zucv].[cnt:OSM ID:qk]</rows>
+        <cols>[federated.19psqbz0b8pklg13fgrcs1r7zucv].[none:City:nk]</cols>
+      </table>
+      <simple-id uuid='{AEE965C3-5F26-4870-9D47-563AE407503D}' />
+    </worksheet>
+    <worksheet name='Coffee Shop Competition per 10,000 Residents (2024)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Decision Matrix (Starbuck Location Analysis 1)' name='federated.1t2stg90oakip01a5ogz20p3zg9o' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1t2stg90oakip01a5ogz20p3zg9o'>
+            <column datatype='real' name='[Cafes per 10,000]' role='measure' type='quantitative' />
+            <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column-instance column='[City]' derivation='None' name='[none:City:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Cafes per 10,000]' derivation='Sum' name='[sum:Cafes per 10,000:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1t2stg90oakip01a5ogz20p3zg9o].[none:City:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1t2stg90oakip01a5ogz20p3zg9o].[sum:Cafes per 10,000:qk]' shelf='columns' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.1t2stg90oakip01a5ogz20p3zg9o].[sum:Cafes per 10,000:qk]' palette='red_10_0' type='interpolated' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1t2stg90oakip01a5ogz20p3zg9o].[sum:Cafes per 10,000:qk]' />
+              <text column='[federated.1t2stg90oakip01a5ogz20p3zg9o].[sum:Cafes per 10,000:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#9b0000' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1t2stg90oakip01a5ogz20p3zg9o].[sum:Cafes per 10,000:qk]</rows>
+        <cols>[federated.1t2stg90oakip01a5ogz20p3zg9o].[none:City:nk]</cols>
+      </table>
+      <simple-id uuid='{0BECD07B-8281-4337-8E82-66F128272091}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.5' source-height='75'>
+    <window class='worksheet' name='Coffee Shop Competition by City'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.19psqbz0b8pklg13fgrcs1r7zucv].[none:Category:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.19psqbz0b8pklg13fgrcs1r7zucv].[none:Category:nk]</field>
+            <field>[federated.19psqbz0b8pklg13fgrcs1r7zucv].[none:OSM ID:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{5EFD8C2C-E883-4C1A-89B3-631F49B8DD5D}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Coffee Shop Competition per 10,000 Residents (2024)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1t2stg90oakip01a5ogz20p3zg9o].[sum:Cafes per 10,000:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.19psqbz0b8pklg13fgrcs1r7zucv].[none:City:nk]</field>
+            <field>[federated.1t2stg90oakip01a5ogz20p3zg9o].[sum:Cafes per 10,000:qk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{776C1E09-8996-4A6A-8600-C77C18C3AAD8}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Coffee Shop Competition by City' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABYlAAAWJQFJUiTw
+      AAAP8klEQVR4nO3daWwc53nA8f87M3svuVzeEkVJJCVS1GkdPmRLlazDh+z4UJPWRdEDbdAC
+      aYu2KFo0MZAWDdoG7Yc07Zc0SBE1Loq4sYwmtmxFkWNZZyxZsm5a933wWopLcne5uzPTD5Qp
+      UodrxZZ2dt/nBxCwZpeLd1b735kRzX2U67ouQmhIKaWMQi9CiEKSAITWJAChNQlAaE0CEFqT
+      AITWJAChNQlAaM0q9ALE58N1XbL9F9nx1mus37yPvixUNMzihd/+fZ6YFeSD19fxvVf7+coP
+      /ppZDNPTm8BXMZHKsFnopReUHAFKRK7vFOu++VW+tf5DIs0P8uTqJTRaV+k4dw0wKa9tpH1O
+      E1FDMXRqK3/3Z7/F93cnC73sgpMjQElwOL31B7zZ4Wftn3+Vl5ZMI2Qp3Nwg1zJ+wKJxzqM8
+      3+gw0XDoGkiSyjr0XTnN8eNl+MqqmVhp0nWhj1BtHZXloevvjMP0nL9CyopRPzGOv7A7eU/I
+      EaAUuFfZsfEo1bNXs3JxCyFLAaB8UeJlfiDHud1v8M/fXk93pp99Rw9xsjPNzlf+npdffpl/
+      +uE2En0J3vrO3/DdDXsZyI7872FuXwfr/uWbvHYoSameKMkRoBT0neNwj03t8jlMCtzuPc1l
+      eLCPy51p8r4Klj/8GD99ezvNX/kP/mJ5fOQeuUHaZ9fzDxu38PzjDxCrD3Fh3y52n8nzRwum
+      lGwAcgQoBY6DDSjD+KX/QpUvRNv8JUxPHWbL8V7I9nLw4DHM1pUsrPk8F+stEkApKK+gzoDU
+      lS5++ctak+qWWSxsC7F10wf0dl/m0PFe5ix7gOjnuFSvkQBKgX8ajy6Oc+HAFg6dG8T++Dc8
+      XAfbvvXXPZRSoBQ3/yaIGZnCqpWL4PAGXt32PifdaTw1p+Her7+AJICSEGDhsy8xKb2fdf/+
+      fTbvOczpk0fZufknbDncdcu9g9FyYqEwZw+8z7Gz57nQ2UfedkCZTJq3mLayq7z+ymZirfNo
+      qC7l93+5CC4Z0eZl/OkfJ/ju917jX/9xG1URRX8yy+Ivt7NyXmzcfX117Ty/aiFf/89/42/3
+      1VD/0Bf5+u89RTxsQOVMvrCkmY3rE7TPm01lsLTfI5X8SmSpcHHtPOnUAP19SVK2IhSOEquI
+      EQmY5DIpBjMu5bEIpgI7m6Yv0UP/kE04Xk1tRRTTUODanP7xN/jLt0y+9o2vsaDORBV61+4R
+      pZSSAMQIJ0/PhQ4OHTnKlvVvEHr6r/iTL84lUuh13UNKKaXFKVAul8Pn8xV6GcVBRXnoS3/I
+      /GWzS/rF/zEtjgCZTIZgMFjoZQiPkU+FENqTAITWJAChNQlAaE0CEFqTAITWJAChNQlAaE0C
+      EFqTAITWJAChNQlAaE0CEFqTAITWJAChNQlAaE0CEFqTAITWJAChNQlAaE0CEFqTAITWJACh
+      NQlAaE0CEFrzcAAurnv96063O3e6TYhPx5ufDepkuHTyOBd6BrAxiMTraWlposwP4JJL9XPh
+      7Gmu9qawyiqZPLWZ2lgQo1Q/xljcM947ArgZzn6wmXf2nGYgm8fOZei5dILO67N/nFyajp0b
+      2br/DOl8nu4zB9j08110DWQLu25RlLx1BHBdkmf2885xh9VrnqAhHsIE8tk09vUxhem+o+w/
+      7rDoV9cwszaInbrCtjc2sfv4dJ5bNKmgyxfFx1tHAHuAEx9dpXHWPBriYczrs6ysQJjA9VQT
+      HYfItCyitS6EoRS+yATmttdw5vxFuR4Qd81TRwAnk6Ir61BdZnLx6D7OXk1ApIrWmbOYUD4y
+      pzyR6CU+pXrM1HJFZWUVw3v6SYEWn2kvPj+eCsDO5Rjq7mDf+iu0zJxGbUgxdHYvr+47xONr
+      X2JuvR8Xl4pY+bjvM0wDNTzMMCMBZLNZHMcZvd1xHFKp1P3dmXvkamKI77yxv9DL4DdWtNPW
+      WFnoZXxmngoABaq8iaefWMP8KRWjs6ku7f4RG36+m8ZfXwJAKpWBMdNrXRcwzdFp5n6/f+yj
+      ltSADNU/zLELvYVeBnlHEQ6HC72Mz8xT1wBWIEjM8jGQzoybYVve1EZ1LkEqC9FoGf3XruGM
+      +b6hoUGMWJmc/oi75qkAVCBCfbnDhfPd2M6NAuyhAYZVCJ8FVVOmkjl5jJ6P/9XTTXH+zFVq
+      aus8djgTxcBbrxkjRNuCB+hYv4VNB0LMqwtBfoAD249QMe8FaixwGh+hOfDfvLc1xkMz6kl3
+      HmfXJZPFz0ws9OpFEfJWACh8Va08+yJsee8D3j2ax1A+6masZumcWgwFRrCch1euZvf7+9j6
+      s6NYsUoeWLaC6TVlhV68KEIeCwBAEapp46kXm0lnhsEKEPJbqI+viJVBWd00Hn9mCqnBLL5I
+      GL9llOwwZ3FveTCAEcr0EY7cabavwjD9RGP+O9wuxKfjqYtgIe43CUBoTQIQWpMAhNYkAKE1
+      CUBoTQIQWpMAhNYkAKE1CUBoTQIQWpMAhNYkAKE1CUBoTQIQWpMAhNYkAKE1CUBoTQIQWpMA
+      hNYkAKE1CUBoTQIQWpMAhNYkAKE1CUBoTQIQWpMAhNa89+G4g+d488ebOdc/PPqJz2awnAUr
+      XuTBqRHcXJrD773GO0eT+K0bnwk9efFanp1fX5g1i6LluQBy/d2ctuv5td/8FcqskQOUUgrL
+      PzLjy85n6exPsWDVl1g45cZQJNNfGjPAxP3luQCS/dcIxiqIRyIErFvP0Gx7kEzKYkJNFZGI
+      eZtHEOLT89g1QI5k/wCRUATHccjnbRzHxR0zMc/O9TI4ECMUdMnn89iOM26gnhB3w2NHgBzD
+      WYN812l2bk+AC75QlAmTp9HUUImlwBkaZDA7SMeerZzFBStE7cSpNE2uI+IfOSLYtj0uGtcd
+      iaUU2LZd6CUAYDt2STynHgsgQMOsRTxS3UfOBTuX5lrXed596xgDa9Yyf1KEYHUby1aVMwy4
+      bp5k53n2bjnK+YVPs2Z+AzDygndvOiyMHZxdzLyyH47jemYtn4XHAjApq26grbphdItrz2XC
+      ez9ix/4zzJg0m3Cwiumzq27cPmsW0w9uYt2hE6ye34APsKzxu2Xb9i3Ds4uVz3ensVH3l8+y
+      SuI59dQ1gOuOvKuMfe9WZoCKqhgMDJLj1lMAZVjE4xWodIr0fV2tKAWeCsBO93PswB5OXOnH
+      dl3AJTdwkQMHLxJvbSIKXD6yg/2nOknnHcAln+7jwMFTxKY0Ul7g9Yvi46lTIMPy4XeS7PjJ
+      f/FTx0/EchgcTFE5YylrZtVgApFokF1bXmd7GoJBP7nUIEZVKytXtxR6+aIIeSsAX5jm+SuY
+      PGcp6aEUOUfhDwYJBgNY5sjBKt60iLWN88ikM2RzNoYvQDgcxGd66mAmioSnAkAplDLx+U18
+      d/jJrlIGli9A1Be4z4sTpUjeNoXWJAChNQlAaE0CEFqTAITWJAChNQlAaE0CEFqTAITWJACh
+      NQlAaE0CEFqTAITWJAChNQlAaE0CEFqTAITWJAChNQlAaE0CEFqTAITWJAChNQlAaE0CEFqT
+      AITWJAChNQlAaE0CEFor4gBc7LyNzMcTn4W3Ph0aINPNnh27Od09MPriNgMR2h9exeyJIcAl
+      03eRD3bu5NjlJL6KBhYtXkJbQzmm+qQHFuJWngvA6b/MnnMZlj+++MagbMOiLD4yjyqfTrDz
+      7Te5Wr2Ip56fytD5fby3aSPmmjW01UcLuXRRhDwXQPJaAlVRQ0tj420HZQ9d+ZBT6ak8u3QR
+      E0IKqh4j3fm/7P7oMm31rQVYsShmHrsGsBnoT1IWLcdQtz+f6T51CqtlJjWh67ebEZpa6unu
+      6qb4h3aK+81jR4BhkgNZcomrHD5sYBgWsepa6iorCPotlIKBgX4qWirGLFxRVlZGPtFNEqiA
+      W2YEc4dtxcgru+FSGs+pxwLwU986m1bjMomebvKZJPt3/oykv5lnXniCpngApRTR6PhzfaUU
+      ynZGjwC5XG7cEGfHcUinS2OIajY7XOglAJDNZkviOfVYABZVje081tg+usXNJdmz4Yfs3Hue
+      iaumYxgGg4NDMGYoquu6uAE/H49tvnmAcyaTIRi8/cyxYhMIeCOAgN9POBwu9DI+M09dA7iu
+      O/I1ZpvyldM8bRK5q12kgVgsTqKnB9sd/Sb6+hL4YmUU/1+HuN88FYCTzdB56Ty9Axmc64Oy
+      7eEk509fJjBlElGgum0u5rHdHE+M3Cef6eLQ0U5amqZ4a2dEUfDWKZCd4cqJvRzrhvJYOUHL
+      JdV3ha5sAyuWTcIHGNUzmdPcwS/efpMLE+Jkr3XRzURWTa8u9OpFEfJUAGaoglkPr6D6ylV6
+      rg3hoqismcTCKU3Ux8yR+1ghZi9ZQ+zcGS5eGiA2/QEWTJpMXXlpnOOL+8tTAaAU/nAFjS0x
+      Jrnjt6sx/x2IVtIys5Lmdhel1PjbhbgL3gpglOIOPwcbd7v65DsJ8f+S60ahNQlAaE0CEFqT
+      AITWJAChNQlAaE0CEFqTAITWJAChNQlAaE0CEFqTAITWJAChNQlAaE0CEFqTAITWJAChNQlA
+      aE0CEFqTAITWJAChNQlAaE0CEFqTAITWJAChNQlAaE0CEFrz6GeDArjkh1Mkk4OocCXxiG9k
+      q+uQGbxGMpUbd29/NE484r/dAwlxR54NwM0Pc+bDbWzeuh3fQ3/Al5dPHtmeS3Pw3f9hd2eE
+      2vIbL/j6uStZ1i4zAsTd8WwAQ4nTdJxJM7mhkkuuPbrdzudJDsODK55jQWNodLsyPbsrwsM8
+      eQ3g2mmOvP8LjNaHaK2LjPvsf9tOkBoME4+X4/f7R798pid3RXic9141bo6eQ+9wJDOXpfMb
+      sG4aAWCnu7mWDGJnE/T2JkgODeMU/7haUSAeO29wyXSf4N0jaR59cg4xAxI33UO5JqY/Rcfu
+      HZx08wwmhwhPnMljj8yl5vqFci6XGzfE2XEcMpnMfdyPeyebzRZ6CQBkc7mSeE49FYAzfI2D
+      ezsItcxjaswkn8/jOC4uDnnbxjAMgtWzeO6lZmwA12F4oIv9O7aw4f0yfmdFKwowTXPc49q2
+      jc/nK8Qufe4syxv7YVlWSTynngog2XOKY2c6iboxdm2/BEDvqR661YdsCw8wo30GEyqClMfH
+      DMSrrOJxp4dvvXOK9IpWwoBhjD+zU0rdEkWxMgxvjIUySuQ59VQAoYrJPLI0wNgDq33JT0BV
+      UF0ZI+gzyOVyN73zuOTzeUzTkkF54q55KoBApJbpc2rHbYt27eSM0cKctiYAPtr8Cqeii1k6
+      v4kyv0EueYntuz5iwvQnCN3uQYX4BJ4K4HaCFROoN26c8rQ8+iTdGzewbtebKJ+FnYfG+ct5
+      /sGmAq5SFCvPBzBh4XN8YcyffeFalq79XRbncuTzNsry4/eZcvojfimeD+D2FJbPj0f+QUQU
+      Me/9IEyI+0gCEFqTAITWJAChNQlAaE0CEFqTAITWJAChtf8Dcx8IBLDTgHUAAAAASUVORK5C
+      YII=
+    </thumbnail>
+    <thumbnail height='192' name='Coffee Shop Competition per 10,000 Residents (2024)' width='192'>
+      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
+      VocveZQAAAAASUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>
