@@ -27,9 +27,9 @@ A Quantitative Decision Making (QDM) project at Seton Hall University. It compar
 | 8 | Existing Starbucks Locations | `tableau/Starbucks_Location_Analysis_NJ.twbx` |
 | 9 | Coffee Shop Competition by City | `tableau/Starbucks Analysis 9-10.twb` |
 | 10 | Coffee Shop Competition per 10,000 Residents (2024) | `tableau/Starbucks Analysis 9-10.twb` |
-| 11 | Average Commercial Rental Rates by City | `tableau/QDM Project Charts 11-13.twbx` |
-| 12 | Commercial Rent vs Household Income | `tableau/QDM Project Charts 11-13.twbx` |
-| 13 | Estimated Annual Rent for a 1,500 SF Starbucks | `tableau/QDM Project Charts 11-13.twbx` |
+| 11 | Average Commercial Rental Rates by City | `tableau/QDM Project Charts 11-13 (1).twbx` |
+| 12 | Commercial Rent vs Household Income | `tableau/QDM Project Charts 11-13 (1).twbx` |
+| 13 | Estimated Annual Rent for a 1,500 SF Starbucks | `tableau/QDM Project Charts 11-13 (1).twbx` |
 
 ## Data
 
