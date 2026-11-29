@@ -15,23 +15,23 @@ A Quantitative Decision Making (QDM) project at Seton Hall University. It compar
 
 ## Charts
 
+All workbooks are in the `tableau/` folder.
+
 | # | Chart | Workbook |
 |---|-------|----------|
 | 1 | Population Comparisons (bar chart, one page per year) | `Population Charts (1).twbx` (dashboard: Population Charts) |
 | 2 | Population Over Time | `Population Charts (1).twbx` |
 | 3 | Median Household Income by Market (2024) | `charts3and4 (2).twbx` |
 | 4 | Income Trends | `charts3and4 (2).twbx` |
-| 5 | Median Age Comparison | `tableau/Quan Project Charts 5 and 6.twbx` |
-| 6 | Population Forecast | `tableau/Quan Project Charts 5 and 6.twbx` |
-| 7 | Median Household Income Forecast (2015–2027) | `tableau/Starbucks_Location_Analysis_NJ.twbx` |
-| 8 | Existing Starbucks Locations | `tableau/Starbucks_Location_Analysis_NJ.twbx` |
+| 5 | Median Age Comparison | `Quan Project Charts 5 and 6.twbx` |
+| 6 | Population Forecast | `Quan Project Charts 5 and 6.twbx` |
+| 7 | Median Household Income Forecast (2015–2027) | `Starbucks_Location_Analysis_NJ.twbx` |
+| 8 | Existing Starbucks Locations | `Starbucks_Location_Analysis_NJ.twbx` |
 | 9 | Coffee Shop Competition by City | `Starbucks Analysis 9-10 (1).twbx` |
 | 10 | Coffee Shop Competition per 10,000 Residents (2024) | `Starbucks Analysis 9-10 (1).twbx` |
-| 11 | Average Commercial Rental Rates by City | `tableau/QDM Project Charts 11-13 (1).twbx` |
-| 12 | Commercial Rent vs Household Income | `tableau/QDM Project Charts 11-13 (1).twbx` |
-| 13 | Estimated Annual Rent for a 1,500 SF Starbucks | `tableau/QDM Project Charts 11-13 (1).twbx` |
-
-Workbooks without a folder in their path are in the top folder of this repo.
+| 11 | Average Commercial Rental Rates by City | `QDM Project Charts 11-13 (1).twbx` |
+| 12 | Commercial Rent vs Household Income | `QDM Project Charts 11-13 (1).twbx` |
+| 13 | Estimated Annual Rent for a 1,500 SF Starbucks | `QDM Project Charts 11-13 (1).twbx` |
 
 ## Data
 
